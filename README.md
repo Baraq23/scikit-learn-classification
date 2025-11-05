@@ -117,8 +117,7 @@ from sklearn.metrics import classification_report, accuracy_score
 
 1. **Clone the repository:**
 ```bash
-git clone https://learn.zone01kisumu.ke/git/barraotieno/classification.git
-cd classification
+git clone https://github.com/Baraq23/scikit-learn-classification.git
 ```
 
 2. **Install required packages:**
